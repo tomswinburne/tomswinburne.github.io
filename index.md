@@ -25,7 +25,7 @@ See <a href="/openings">open positions</a> or email <code>tswin-at-umich-dot-edu
 <a href="/team">Past members</a> have gone on to obtain competitive positions in academia and industry.
 <br>
 <br>
-<u><strong>Some recent research produces</strong></u>
+<u><strong>Some recent research products</strong></u>
 <br>
 See <a href="https://scholar.google.com/citations?hl=en&user=vgHQd9cAAAAJ&view_op=list_works&sortby=pubdate" target="_new">Google Scholar</a> for an up-to-date list.
 <br>
@@ -36,7 +36,6 @@ See <a href="https://scholar.google.com/citations?hl=en&user=vgHQd9cAAAAJ&view_o
     - Original POPS UQ paper (<a href="https://iopscience.iop.org/article/10.1088/2632-2153/ad9fce/meta" _target="_new">ML:S&T 2025</a>)
 - <em>Beyond differentiable methods: simulations-as-functions</em>
     - D-DOS fine-tuning (<a href="https://sites.google.com/view/ai4mat/home" target="_new">NeurIPS AI4Mat 2025</a> / <a href="https://arxiv.org/abs/2502.18191" target="_new">Nat. Comm. 2026</a>)
-<!--<br><em>Learning latent entropies to improve MLIPS from phase diagrams: a new data source</em>-->
     - Implicit propagation in MD (<a href="https://www.nature.com/articles/s41524-024-01506-0" _target="_new">NPJ 2025</a> <strong>featured</strong> / <a href="https://github.com/marseille-matmol/LammpsImplicitDerivative" target="_new">code</a>)
 - <em>Multi-scale modeling of plasticity and diffusion</em>
     - MLIPS for bcc plasticity (<a href="https://www.nature.com/articles/s41467-025-62390-w" target="_new" >Nat. Comm. 25</a>/<a href="https://github.com/tomswinburne/pafi" target="_new">PAFI</a>)
