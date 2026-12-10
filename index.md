@@ -14,7 +14,7 @@ See <a href="/openings">open positions</a> or email <code>tswin-at-umich-dot-edu
 See <a href="https://scholar.google.com/citations?hl=en&user=vgHQd9cAAAAJ&view_op=list_works&sortby=pubdate" target="_new">Google Scholar</a> for an up-to-date list.
 <br>
 - <em>POPS: Solving Bayes' ignorance of model-form UQ</em>
-    - <a href="pops-uq.github.io" target="_new">POPS-UQ code</a>: <code>pip install popsregression</code>
+    - <a href="https://pops-uq.github.io" target="_new">POPS-UQ code</a>: <code>pip install popsregression</code>
     - PAC-Bayes with misspecification (<a href="https://openreview.net/pdf?id=gD3LoosP0w" target="_new">NeurIPS Sim2Sci</a> / tbc)
     - POPS UQ + propagation in MD (<a href="https://arxiv.org/abs/2502.07104" target="_new">NPJ 2025</a>)
     - Original POPS UQ paper (<a href="https://iopscience.iop.org/article/10.1088/2632-2153/ad9fce/meta" _target="_new">ML:S&T 2025</a>)
