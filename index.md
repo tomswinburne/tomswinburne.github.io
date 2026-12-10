@@ -40,8 +40,8 @@ See <a href="https://scholar.google.com/citations?hl=en&user=vgHQd9cAAAAJ&view_o
 - <em>Multi-scale modeling of plasticity and diffusion</em>
     - MLIPS for bcc plasticity (<a href="https://www.nature.com/articles/s41467-025-62390-w" target="_new" >Nat. Comm. 25</a>/<a href="https://github.com/tomswinburne/pafi" target="_new">PAFI</a>)
     - Coarse-graining & forecasting atomic simulations (<a href="http://dx.doi.org/10.1103/PhysRevLett.131.236101" target="_new" > PRL 2023)</a>
-    - Embedding <em>ab initio</em> in MLIPs for solute studies (<a href="https://doi.org/10.1016/j.actamat.2023.118734" target="_new" >Acta Mat. 2023 </a>)
-    - A15 defects in fcc (<a href="https://www.nature.com/articles/s41467-023-38729-6" target="_new" >Nat. Comm. 2023</a> / <a href="https://github.com/tomswinburne/tammber" target="_new">TAMMBER</a> / Marinica Group)
+    - QM/ML for dislocation-solute interactions (<a href="https://doi.org/10.1016/j.actamat.2023.118734" target="_new" >Acta Mat. 2023 </a>)
+    - A15 defects in fcc (<a href="https://www.nature.com/articles/s41467-023-38729-6" target="_new" >Nat. Comm. 2023</a> / <a href="https://github.com/tomswinburne/tammber" target="_new">TAMMBER</a>)
 <br>
 <br>
 <u><strong>Some recent/upcoming conferences </strong></u><br>
