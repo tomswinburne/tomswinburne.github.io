@@ -31,11 +31,11 @@ See <a href="https://scholar.google.com/citations?hl=en&user=vgHQd9cAAAAJ&view_o
 <br>
 - <em>POPS: Solving Bayes' ignorance of model-form UQ</em>
     - <a href="pops-uq.github.io" target="_new">POPS-UQ code</a>: <text>pip install popsregression</text>
-    - PAC-Bayes with misspecification (<a href="https://openreview.net/pdf?id=gD3LoosP0w" target="_new">NeurIPS Sim2Sci 2026</a> / tbc)
+    - PAC-Bayes with misspecification (<a href="https://openreview.net/pdf?id=gD3LoosP0w" target="_new">NeurIPS Sim2Sci</a> / tbc)
     - POPS UQ + propagation in MD (<a href="https://arxiv.org/abs/2502.07104" target="_new">NPJ 2025</a>)
     - Original POPS UQ paper (<a href="https://iopscience.iop.org/article/10.1088/2632-2153/ad9fce/meta" _target="_new">ML:S&T 2025</a>)
 - <em>Beyond differentiable methods: simulations-as-functions</em>
-    - D-DOS fine-tuning (<a href="https://sites.google.com/view/ai4mat/home" target="_new">NeurIPS AI4Mat 2025</a> / <a href="https://arxiv.org/abs/2502.18191" target="_new">Nat. Comm. 2026</a>)
+    - Thermodynamic fine-tuning (<a href="https://sites.google.com/view/ai4mat/home" target="_new">NeurIPS AI4Mat</a> / <a href="https://arxiv.org/abs/2502.18191" target="_new">Nat. Comm. 2026</a>)
     - Implicit propagation in MD (<a href="https://www.nature.com/articles/s41524-024-01506-0" _target="_new">NPJ 2025</a> <strong>featured</strong> / <a href="https://github.com/marseille-matmol/LammpsImplicitDerivative" target="_new">code</a>)
 - <em>Multi-scale modeling of plasticity and diffusion</em>
     - MLIPS for bcc plastic flow (<a href="https://www.nature.com/articles/s41467-025-62390-w" target="_new" >Nat. Comm. 25</a> / <a href="https://github.com/tomswinburne/pafi" target="_new">PAFI</a> code)
