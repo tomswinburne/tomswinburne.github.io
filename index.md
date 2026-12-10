@@ -38,10 +38,10 @@ See <a href="https://scholar.google.com/citations?hl=en&user=vgHQd9cAAAAJ&view_o
     - D-DOS fine-tuning (<a href="https://sites.google.com/view/ai4mat/home" target="_new">NeurIPS AI4Mat 2025</a> / <a href="https://arxiv.org/abs/2502.18191" target="_new">Nat. Comm. 2026</a>)
     - Implicit propagation in MD (<a href="https://www.nature.com/articles/s41524-024-01506-0" _target="_new">NPJ 2025</a> <strong>featured</strong> / <a href="https://github.com/marseille-matmol/LammpsImplicitDerivative" target="_new">code</a>)
 - <em>Multi-scale modeling of plasticity and diffusion</em>
-    - MLIPS for bcc plasticity (<a href="https://www.nature.com/articles/s41467-025-62390-w" target="_new" >Nat. Comm. 25</a>/<a href="https://github.com/tomswinburne/pafi" target="_new">PAFI</a>)
-    - Coarse-graining & forecasting atomic simulations (<a href="http://dx.doi.org/10.1103/PhysRevLett.131.236101" target="_new" > PRL 2023)</a>
+    - MLIPS for bcc plastic flow (<a href="https://www.nature.com/articles/s41467-025-62390-w" target="_new" >Nat. Comm. 25</a> / <a href="https://github.com/tomswinburne/pafi" target="_new">PAFI</a> code)
+    - Coarse-graining & forecasting MD in latent space (<a href="http://dx.doi.org/10.1103/PhysRevLett.131.236101" target="_new" > PRL 2023)</a>
     - QM/ML for dislocation-solute interactions (<a href="https://doi.org/10.1016/j.actamat.2023.118734" target="_new" >Acta Mat. 2023 </a>)
-    - A15 defects in fcc (<a href="https://www.nature.com/articles/s41467-023-38729-6" target="_new" >Nat. Comm. 2023</a> / <a href="https://github.com/tomswinburne/tammber" target="_new">TAMMBER</a>)
+    - A15 defects in fcc (<a href="https://www.nature.com/articles/s41467-023-38729-6" target="_new" >Nat. Comm. 2023</a> / <a href="https://github.com/tomswinburne/tammber" target="_new">TAMMBER</a> code)
 <br>
 <br>
 <u><strong>Some recent/upcoming conferences </strong></u><br>
