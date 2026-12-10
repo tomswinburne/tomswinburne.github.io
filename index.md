@@ -27,21 +27,20 @@ See <a href="/openings">open positions</a> or email <code>tswin-at-umich-dot-edu
 <br>
 <u><strong>Recent representative work</strong></u><br>
 See <a href="https://scholar.google.com/citations?hl=en&user=vgHQd9cAAAAJ&view_op=list_works&sortby=pubdate" target="_new">Google Scholar</a> for an up-to-date list.
-- Thermodynamic fine-tuning (<a href="https://sites.google.com/view/ai4mat/home" target="_new">NeurIPS AI4Mat</a> / <a href="https://arxiv.org/abs/2502.18191" target="_new">Nat. Comm. 2026</a>)<br>
-<em>MLIP phase diagrams as functions, for UQ and inverse problems !</em> 
-- Entropy of dislocation glide (<a href="https://www.nature.com/articles/s41467-025-62390-w" target="_new" >Nat. Comm. 25</a>/<a href="https://github.com/tomswinburne/pafi" target="_new">PAFI</a>/Rodney Group)
+
+<strong>Solving Bayes' ignorance of model-form UQ: <a href="pops-uq.github.io" target="_new">POPS code</a>.</strong><br>
+- PAC-Bayesian learning under misspecification (<a href="https://openreview.net/pdf?id=gD3LoosP0w" target="_new">NeurIPS Sim2Sci 2026</a> / tbc)<br>
+- Model-form UQ + propagation in MD (<a href="https://arxiv.org/abs/2502.07104" target="_new">NPJ 2025</a>)<br>
+- Original POPS UQ paper (<a href="https://iopscience.iop.org/article/10.1088/2632-2153/ad9fce/meta" _target="_new">ML:S&T 2025</a>)<br>
 <br>
-<em>Why ML potentials are required to accurately model bcc plastic flow.</em>
+<strong>Beyond differentiable methods: simulations-as-functions</strong>
+- D-DOS fine-tuning (<a href="https://sites.google.com/view/ai4mat/home" target="_new">NeurIPS AI4Mat 2025</a> / <a href="https://arxiv.org/abs/2502.18191" target="_new">Nat. Comm. 2026</a>)<br>
+<em>Learning latent entropies to improve MLIPS from phase diagrams: a new data source</em>
 - Implicit differentiation in MD (<a href="https://www.nature.com/articles/s41524-024-01506-0" _target="_new">NPJ 2025</a> <strong>featured</strong> / <a href="https://github.com/marseille-matmol/LammpsImplicitDerivative" target="_new">code</a>)<br>
-<em>MLIP energy landscapes as functions, for UQ and inverse problems !</em>
-- Misspecification uncertainty in MD (<a href="https://arxiv.org/abs/2502.07104" target="_new">NPJ 2025</a> / <a href="https://github.com/tomswinburne/POPS-Regression" target="_new">code</a>)
-<br><em>Using POPS to explore model-form UQ of SNAP and MACE.</em>
 <br>
-- POPS deterministic model-form UQ (<a href="https://iopscience.iop.org/article/10.1088/2632-2153/ad9fce/meta" _target="_new">ML:S&T 2025</a> / <a href="https://github.com/tomswinburne/POPS-Regression" target="_new">code</a>)
-<br>
-<em>Solving Bayes' ignorance of model-form UQ (misspecification).</em>
-- MACE foundation potentials (Csyani Group / <a href="https://arxiv.org/abs/2401.00096" target="_new" >JCP 2025)</a><br>
-<em>Section A.13. Dislocations are a tough extrapolation test for UMLIPs.</em>
+<strong>Multi-scale modeling of plasticity and diffusion</strong>
+- Entropy of dislocation glide (<a href="https://www.nature.com/articles/s41467-025-62390-w" target="_new" >Nat. Comm. 25</a>/<a href="https://github.com/tomswinburne/pafi" target="_new">PAFI</a>)<br>
+<em>Carefully trained MLIPs can quantitatively model bcc plastic flow.</em>
 - Coarse-graining & forecasting atomic simulations
 (<a href="http://dx.doi.org/10.1103/PhysRevLett.131.236101" target="_new" > PRL 2023)</a><br>
 <em>ML feature vectors used for MLIPs can also forecast complex futures</em>
@@ -54,8 +53,6 @@ See <a href="https://scholar.google.com/citations?hl=en&user=vgHQd9cAAAAJ&view_o
 <em>Irradiation defects can grow as three-dimensional Laves phase clusters</em>
 <br>
 <br>
-
-
 <u><strong>Some recent/upcoming conferences </strong></u><br>
 <em>&#9734; =invited, &dagger;=organizer</em><br>
 &#9734; <a href="https://www.ipam.ucla.edu/programs/long-programs/" target="_new">IPAM AIMAT</a>, UCLA, 10/27<br>
