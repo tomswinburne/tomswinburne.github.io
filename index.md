@@ -43,7 +43,7 @@ See <a href="https://scholar.google.com/citations?hl=en&user=vgHQd9cAAAAJ&view_o
 - <em>Data-driven long timescale methods</em>
     - Coarse-graining & forecasting MD in latent space (<a href="http://dx.doi.org/10.1103/PhysRevLett.131.236101" target="_new" > PRL 2023)</a>
     - A15 defects in fcc (<a href="https://www.nature.com/articles/s41467-023-38729-6" target="_new" >Nat. Comm. 2023</a> / <a href="https://github.com/tomswinburne/tammber" target="_new">TAMMBER</a> code)
-<br>
+
 <br>
 <u><strong>Some recent/upcoming conferences </strong></u><br>
 <em>&#9734; =invited, &dagger;=organizer</em><br>
