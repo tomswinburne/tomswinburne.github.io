@@ -25,41 +25,24 @@ See <a href="/openings">open positions</a> or email <code>tswin-at-umich-dot-edu
 <a href="/team">Past members</a> have gone on to obtain competitive positions in academia and industry.
 <br>
 <br>
-<u><strong>Recent representative work</strong></u>
+<u><strong>Some recent research produces</strong></u>
 <br>
 See <a href="https://scholar.google.com/citations?hl=en&user=vgHQd9cAAAAJ&view_op=list_works&sortby=pubdate" target="_new">Google Scholar</a> for an up-to-date list.
 <br>
-<br>
-<em>Solving Bayes' ignorance of model-form UQ: <a href="pops-uq.github.io" target="_new">POPS code</a>.</em>
-<br>
-- PAC-Bayesian learning under misspecification (<a href="https://openreview.net/pdf?id=gD3LoosP0w" target="_new">NeurIPS Sim2Sci 2026</a> / tbc)
-<br>
-- Model-form UQ + propagation in MD (<a href="https://arxiv.org/abs/2502.07104" target="_new">NPJ 2025</a>)
-<br>
-- Original POPS UQ paper (<a href="https://iopscience.iop.org/article/10.1088/2632-2153/ad9fce/meta" _target="_new">ML:S&T 2025</a>)
-<br>
-<br>
-<em>Beyond differentiable methods: simulations-as-functions</em>
-<br>
-- D-DOS fine-tuning (<a href="https://sites.google.com/view/ai4mat/home" target="_new">NeurIPS AI4Mat 2025</a> / <a href="https://arxiv.org/abs/2502.18191" target="_new">Nat. Comm. 2026</a>)
+- <em>POPS: Solving Bayes' ignorance of model-form UQ</em>
+    - <a href="pops-uq.github.io" target="_new">POPS-UQ code</a>: <text>pip install popsregression</text>
+    - PAC-Bayes with misspecification (<a href="https://openreview.net/pdf?id=gD3LoosP0w" target="_new">NeurIPS Sim2Sci 2026</a> / tbc)
+    - POPS UQ + propagation in MD (<a href="https://arxiv.org/abs/2502.07104" target="_new">NPJ 2025</a>)
+    - Original POPS UQ paper (<a href="https://iopscience.iop.org/article/10.1088/2632-2153/ad9fce/meta" _target="_new">ML:S&T 2025</a>)
+- <em>Beyond differentiable methods: simulations-as-functions</em>
+    - D-DOS fine-tuning (<a href="https://sites.google.com/view/ai4mat/home" target="_new">NeurIPS AI4Mat 2025</a> / <a href="https://arxiv.org/abs/2502.18191" target="_new">Nat. Comm. 2026</a>)
 <!--<br><em>Learning latent entropies to improve MLIPS from phase diagrams: a new data source</em>-->
-<br>
-- Implicit differentiation in MD (<a href="https://www.nature.com/articles/s41524-024-01506-0" _target="_new">NPJ 2025</a> <strong>featured</strong> / <a href="https://github.com/marseille-matmol/LammpsImplicitDerivative" target="_new">code</a>)
-<br>
-<br>
-<em>Multi-scale modeling of plasticity and diffusion</em>
-<br>
-- Entropy of dislocation glide (<a href="https://www.nature.com/articles/s41467-025-62390-w" target="_new" >Nat. Comm. 25</a>/<a href="https://github.com/tomswinburne/pafi" target="_new">PAFI</a>)
-<!--<br><em>Carefully trained MLIPs can quantitatively model bcc plastic flow.</em>-->
-<br>
-- Coarse-graining & forecasting atomic simulations (<a href="http://dx.doi.org/10.1103/PhysRevLett.131.236101" target="_new" > PRL 2023)</a>
-<!--<br><em>ML feature vectors used for MLIPs can also forecast complex futures</em>-->
-<br>
-- Embedding <em>ab initio</em> in MLIPs for solute studies (<a href="https://doi.org/10.1016/j.actamat.2023.118734" target="_new" >Acta Mat. 2023 </a>)
-<!--<br><em>QM/ML for dislocation-solute interactions. Applied to W alloys</em>-->
-<br>
-- A15 defects in fcc (<a href="https://www.nature.com/articles/s41467-023-38729-6" target="_new" >Nat. Comm. 2023</a> / <a href="https://github.com/tomswinburne/tammber" target="_new">TAMMBER</a> / Marinica Group)
-<!--<br><em>Irradiation defects can grow as three-dimensional Laves phase clusters</em>-->
+    - Implicit propagation in MD (<a href="https://www.nature.com/articles/s41524-024-01506-0" _target="_new">NPJ 2025</a> <strong>featured</strong> / <a href="https://github.com/marseille-matmol/LammpsImplicitDerivative" target="_new">code</a>)
+- <em>Multi-scale modeling of plasticity and diffusion</em>
+    - MLIPS for bcc plasticity (<a href="https://www.nature.com/articles/s41467-025-62390-w" target="_new" >Nat. Comm. 25</a>/<a href="https://github.com/tomswinburne/pafi" target="_new">PAFI</a>)
+    - Coarse-graining & forecasting atomic simulations (<a href="http://dx.doi.org/10.1103/PhysRevLett.131.236101" target="_new" > PRL 2023)</a>
+    - Embedding <em>ab initio</em> in MLIPs for solute studies (<a href="https://doi.org/10.1016/j.actamat.2023.118734" target="_new" >Acta Mat. 2023 </a>)
+    - A15 defects in fcc (<a href="https://www.nature.com/articles/s41467-023-38729-6" target="_new" >Nat. Comm. 2023</a> / <a href="https://github.com/tomswinburne/tammber" target="_new">TAMMBER</a> / Marinica Group)
 <br>
 <br>
 <u><strong>Some recent/upcoming conferences </strong></u><br>
