@@ -5,7 +5,7 @@
 <br>
 Metallic alloys uniquely combine strength, ductility and reusability due to an often mysterious hierarchy of plasticity mechanisms. The LM3 lab develops new simulation methods connecting atomic dynamics, microstructure and mechanical properties. We collaborate widely, drawing from applied math, machine learning, physics and mechanics.
 <br>
-See <a href="/openings">open positions</a> or email <code>tswin-at-umich-dot-edu</code>.
+See <a href="/openings">open positions</a> or email <code>tswin-at-umich-dot-edu</code>. Currently we are improving atomic models from new data sources, building new methods for mesoscale simulations, and instilling true UQ into modeling and discovery pipelines.
 <a href="/team">Past members</a> have gone on to obtain competitive positions in academia and industry.
 <br>
 <br>
